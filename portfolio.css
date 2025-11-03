@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:rgb(145, 121, 88);
+    color: rgb(6, 5, 5);
+    font-size: 18px;
+
+    
+}
+
+#Header{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    height: 130px;
+    text-align: center;
+    color: rgb(145, 121, 88);
+    background-color: white;
+    
+    
+}
+#nav{
+    height: 25px;
+    background-color:rgb(145, 121, 88);
+}
+#nav,a{
+    color: black;
+    padding-right: 50px;
+    padding-top: 8px;
+    font-size: small;
+    
+}
+
+#profile{
+    height: 235px;
+    width: 240px;
+    margin-left: 590px;
+    background-color: white;
+
+}
+
+#About{
+    height:350px;
+    margin-top: 50px;
+    background-color:white;
+
+
+}
+
+#Skill{
+    height: 350px;
+    padding-top:20px ;
+    margin-top:50px ;
+    background-color: white;
+    
+}
+
+#language{
+    height: 130px;
+    padding-top:20px ;
+    margin-top: 50px;
+    background-color:white;
+
+}
+
+#Project{
+    height: 200px;
+   
+    padding-top: 20px;
+    margin-top: 50px;
+    background-color: white;
+}
+
+#contact{
+    height: 120px;
+   
+    margin-top: 50px;
+    background-color: white;
+    
+}
